@@ -13,7 +13,7 @@
 
 | 项目 | 值 |
 |---|---|
-| 机型 | Meitu T8 & T8s |
+| 机型 | T8/MP1602/Victoria & T8s/MP1701/VictoriaS |
 | 代号 | Victoria & VictoriaS |
 | 分区表 | GPT，by-name 路径 `/dev/block/platform/mtk-msdc.0/by-name` |
 | 特殊分区 | `meitu_info`（美图机型信息，本 recovery 已加入备份支持） |
