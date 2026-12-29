@@ -1,11 +1,11 @@
-# TWRP 3.4.0 for Meitu T8s (MP1701 / MT6797)
+# TWRP 3.4.0 for Meitu T8 & T8s
 
-美图 T8s 的 TWRP Recovery，基于 **Redmi Note 3 (MTK) / hennessy** 的官方 TWRP 3.4.0-0 移植适配。
+美图 T8 系列的 TWRP Recovery。基于 **Redmi Note 3 (MTK) / hennessy** 的官方 TWRP 3.4.0-0 移植适配。
 
 > **移植基线（Base / Ported from）**
 > - 原机型：**Xiaomi Redmi Note 3 (MediaTek) — codename `hennessy`，SoC MT6795**
 > - 原包：`twrp-3.4.0-0-hennessy.img`（TeamWin 官方发布，TWRP 3.4.0-0）
-> - 适配目标：**Meitu T8s — 型号 MP1701，SoC MT6797（Helio X20/X25），代号 `VictoriaS`**
+> - 适配目标：**Meitu T8 & T8s — SoC MT6797（Helio X20/X25），代号 `Victoria & VictoriaS`**
 >
 > 本包不是从源码编译，而是**镜像级移植**：替换内核/ramdisk 中的 fstab、设备标识与分区映射，使其适配 T8s 的分区布局（`mtk-msdc.0/by-name`，含美图独有的 `meitu_info` 分区）。移植过程见 `port_twrp.py`。
 
@@ -13,16 +13,14 @@
 
 | 项目 | 值 |
 |---|---|
-| 机型 | Meitu T8s |
-| 型号 | MP1701 |
-| SoC | MediaTek MT6797 (Helio X20/X25) |
-| 代号 | VictoriaS |
+| 机型 | Meitu T8 & T8s |
+| 代号 | Victoria & VictoriaS |
 | 分区表 | GPT，by-name 路径 `/dev/block/platform/mtk-msdc.0/by-name` |
 | 特殊分区 | `meitu_info`（美图机型信息，本 recovery 已加入备份支持） |
 
 ## 支持的分区备份/恢复
 
-`system` `data` `cache` `boot` `recovery` `logo` `nvram` `nvdata` `protect_f` `protect_s` `frp` `metadata` `meitu_info`，以及 USB-OTG。
+`system` `data` `cache` `boot` `recovery` `logo` `nvram` `nvdata` `protect_f` `protect_s` `frp` `metadata` `meitu_info`
 
 ## 使用前提
 
@@ -69,7 +67,7 @@ fastboot boot TWRP3.4.0.img    # 先临时启动验证，确认可用再正式�
 
 - **TeamWin Recovery Project** — TWRP 本体，GPL-3.0
 - **Redmi Note 3 (hennessy) 的官方 TWRP 3.4.0-0** — 本移植的基线镜像
-- 移植脚本与 T8s 适配（fstab、设备标识、分区映射）— 本仓库作者
+- 移植脚本与 T8 & T8s 适配（fstab、设备标识、分区映射）— 本仓库作者
 
 ## 许可证
 
