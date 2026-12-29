@@ -1,6 +1,7 @@
 # TWRP 3.4.0 for Meitu T8 & T8s
 
 美图 T8 系列的 TWRP Recovery。基于 **Redmi Note 3 (MTK) / hennessy** 的官方 TWRP 3.4.0-0 移植适配。
+注：进入Recovery后如果黑屏。请按一下电源键锁屏，再按一下电源键，即可正常点亮屏幕。
 
 > **移植基线（Base / Ported from）**
 > - 原机型：**Xiaomi Redmi Note 3 (MediaTek) — codename `hennessy`，SoC MT6795**
